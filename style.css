@@ -1,0 +1,32 @@
+@keyframes color-change {
+    0%{
+        color: #D6FF6B;
+    }
+
+    50%{
+        color:#FD98FB;
+    }
+
+    100%{
+        color:#ffffff
+    }
+}
+
+body {
+    font-family: Inter,  sans-serif; /* Font family */
+    font-size: 13px; /* O tamanho da fonte principal<p></p> tag  */
+    background-color: #5988FF; /* A cor do plano de fundo da página */
+    color: #ffc5fe; /* A cor do texto */ 
+}
+h1 {
+    color: #D6FF6B; /* A cor do cabeçalho */
+    font-size: 25px; /* A cor da fonte do cabeçalho */
+    font-family: Inter, serif; /* A font usada no cabeçalho*/
+    animation: color-change 3s infinite; /* Animação de mudança de cor */
+}
+h2 {
+    color: #D6FF6B; /* A cor do cabeçalho */
+    font-size: 23px; /* A cor da fonte do cabeçalho */
+    font-family: Inter, serif; /* A font usada no cabeçalho*/
+    animation: color-change 3s infinite; /* Animação de mudança de cor */
+}
